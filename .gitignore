@@ -1,0 +1,8 @@
+node_modules/
+.config/
+.vercel/
+.ds_store
+*.log
+
+.vercel
+.env*
